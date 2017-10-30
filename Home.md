@@ -2,10 +2,18 @@ Welcome to the GetFacts wiki!
 
 # Features
 * Supports XML and HTML data
-* Dynamic display
+* Dynamic and adaptive display
+* Visual template editor
+* Portable/Desktop version
 
 # How-to's
 * [Edit the configuration](HowToConfigure)
+* Create a simple template
+
+# Community
+* Submit a new template
 
 # Technical information
+* Source code
+* Requirements
 * [Versions history](Versions)
