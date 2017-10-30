@@ -1,9 +1,8 @@
 Welcome to the GetFacts wiki!
 
 # Features
-* Adaptive display
-* Local data cache
-* Video playback
+* Supports XML and HTML data
+* Dynamic display
 
 # How-to's
 * [Edit the configuration](HowToConfigure)
