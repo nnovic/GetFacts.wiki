@@ -7,7 +7,7 @@ Welcome to the GetFacts wiki!
 * Portable/Desktop version
 
 # How-to's
-* [Edit the configuration](HowToConfigure)
+* [Edit the configuration](Configure-GetFactsApp)
 * [Create a simple HTML template](Create-an-HTML-template)
 
 # Community
