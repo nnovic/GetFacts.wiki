@@ -8,7 +8,7 @@ Welcome to the GetFacts wiki!
 
 # How-to's
 * [Edit the configuration](HowToConfigure)
-* Create a simple template
+* [Create a simple HTML template](HowToCreateHtmlTemplate)
 
 # Community
 * Submit a new template
