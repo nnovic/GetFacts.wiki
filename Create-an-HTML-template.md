@@ -35,8 +35,19 @@ In this tutorial, the data to analyze is an HTML page.
 2. Paste the URL of the targetted page (https://github.com/explore) in the dedicated textbox.
 3. Click on the "Browse..." button.
 
-### Download content from an URL
+### Layout
+![(Image: layout of the "Explore source code" tab)](https://github.com/nnovic/GetFacts/blob/master/docs/source_explorer_screenshot.png)
+The block of text on the left is the HTML code downloaded from https://github.com/explore. The structure on the right is the same code displayed as a tree.
 
-### Adjust the encoding
+Below are two textboxes that will be used to test XPath queries. XPath is the most important of the two "languages" that are used to extract data from the code (and the second is: Regular expressions).
 
+# References
 
+###### XPath
+* https://en.wikipedia.org/wiki/XPath
+* https://www.w3schools.com/xml/xpath_intro.asp
+* https://msdn.microsoft.com/en-us/library/ms256471%28v=vs.110%29.aspx
+
+###### Regular expressions
+* https://en.wikipedia.org/wiki/Regular_expression
+* https://msdn.microsoft.com/fr-fr/library/hs600312%28v=vs.110%29.aspx
