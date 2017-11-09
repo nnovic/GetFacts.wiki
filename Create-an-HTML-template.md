@@ -37,9 +37,26 @@ In this tutorial, the data to analyze is an HTML page.
 
 ### Layout
 ![(Image: layout of the "Explore source code" tab)](https://github.com/nnovic/GetFacts/blob/master/docs/source_explorer_screenshot.png)
+
 The block of text on the left is the HTML code downloaded from https://github.com/explore. The structure on the right is the same code displayed as a tree.
 
 Below are two textboxes that will be used to test XPath queries. XPath is the most important of the two "languages" that are used to extract data from the code (and the second is: Regular expressions).
+
+# Analyze data
+
+### Tip
+At this point, it can be useful to open the same page in the web browser. Popular web browsers, such as Firefox, have "developer tools" that can be activated to help with the analysis of the HTML code.
+
+### Trial and error
+The creation of the template will involve a lot of "trial and error". It implies switching from the "Explore source code" tab to the "Edit template" tab, back and forth, until the desired data is displayed properly.
+
+# Page data
+From GetFacts' perspective, the "page" is the very HTML page that has been downloaded in the previous sections of the tutorial. It contains one or more "sections", each "section" containing "articles". The finality of GetFacts is to display thoses articles.
+
+The "page" in GetFacts is made of:
+* a title
+* a short description/caption/catch-phrase
+* an image and/or a video
 
 # References
 
