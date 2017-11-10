@@ -69,7 +69,7 @@ The "page" in GetFacts is made of:
 
 In HTML, the page title will usually be the text between the "<title>" and "</title>" tags.
 1. Click on the magnifier icon, 
-2. Type "<title>"rr in the search box and hit "Enter" to locate the text of the title
+2. Type "<title>" in the search box and hit "Enter" to locate the text of the title
 3. Click on the text of the title (hyperlink)
 4. See how the corresponding node is selected in the tree
 5. Inspect the suggested XPath Expression for the selection
@@ -84,8 +84,8 @@ In HTML, the page will usually have a "favicon" defined inside the "\<head\>" se
 3. The XPath expression can be modified and tested. In this example, it can be simplified like this:
 > /html/head/link[@rel="icon"]/@href
 
-###### Edit and test the template
-
+### Edit and test the template
+![(Image: preview of the page template)](https://github.com/nnovic/GetFacts/blob/master/docs/preview_page_template.png)
 
 # References
 
