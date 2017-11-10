@@ -51,12 +51,28 @@ At this point, it can be useful to open the same page in the web browser. Popula
 The creation of the template will involve a lot of "trial and error". It implies switching from the "Explore source code" tab to the "Edit template" tab, back and forth, until the desired data is displayed properly.
 
 # Page data
+![(Image: parts of the page in the web browser)](https://github.com/nnovic/GetFacts/blob/master/docs/github_explore.png)
+
 From GetFacts' perspective, the "page" is the very HTML page that has been downloaded in the previous sections of the tutorial. It contains one or more "sections", each "section" containing "articles". The finality of GetFacts is to display thoses articles.
 
 The "page" in GetFacts is made of:
 * a title
 * a short description/caption/catch-phrase
 * an image and/or a video
+
+### Locate the elements of the Page in the HTML code
+
+###### Page title
+![(Image: locate web page title)](https://github.com/nnovic/GetFacts/blob/master/docs/find_html_title.png)
+
+![(Image: inspect xpath expression for title)](https://github.com/nnovic/GetFacts/blob/master/docs/found_html_title.png)
+
+In HTML, the page title will usually be the text between the "<title>" and "</title>" tags.
+1. Click on the magnifier icon, 
+2. Type "<title>"rr in the search box and hit "Enter" to locate the text of the title
+3. Click on the text of the title (hyperlink)
+4. See how the corresponding node is selected in the tree
+5. Inspect the suggested XPath Expression for the selection
 
 # References
 
