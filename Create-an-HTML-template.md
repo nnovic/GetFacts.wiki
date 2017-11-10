@@ -83,6 +83,7 @@ xxxxxxxxx
 * /html/head/title
 * /html/head/meta[@name=\"description\"]/@content
 * /html/head/link[@rel=\"shortcut icon\"]/@href
+* /html/head/link[@rel="icon"]/@href
 
 ###### HTML
 
