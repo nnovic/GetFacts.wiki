@@ -74,7 +74,17 @@ In HTML, the page title will usually be the text between the "<title>" and "</ti
 4. See how the corresponding node is selected in the tree
 5. Inspect the suggested XPath Expression for the selection
 
+###### Page icon
+xxxxxxxxx
+
 # References
+
+###### frequently used xpath expressions
+* /html/head/title
+* /html/head/meta[@name=\"description\"]/@content
+* /html/head/link[@rel=\"shortcut icon\"]/@href
+
+###### HTML
 
 ###### XPath
 * https://en.wikipedia.org/wiki/XPath
