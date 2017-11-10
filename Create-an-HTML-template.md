@@ -75,7 +75,17 @@ In HTML, the page title will usually be the text between the "<title>" and "</ti
 5. Inspect the suggested XPath Expression for the selection
 
 ###### Page icon
-xxxxxxxxx
+![(Image: inspect xpath expression for favicon)](https://github.com/nnovic/GetFacts/blob/master/docs/find_html_favicon.png)
+
+In HTML, the page will usually have a "favicon" defined inside the "\<head\>" section. This is the small picture that is displayed in the tab of the web browser, next to the title of the page.
+
+1. Click on the magnifier icon, type "favicon" in the search box and hit "Enter" to locate the URL of the picture.
+2. Click on the link of the "href" attribute and inspect the resulting XPath expression
+3. The XPath expression can be modified and tested. In this example, it can be simplified like this:
+> /html/head/link[@rel="icon"]/@href
+
+###### Edit and test the template
+
 
 # References
 
