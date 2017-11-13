@@ -87,6 +87,20 @@ In HTML, the page will usually have a "favicon" defined inside the "\<head\>" se
 ### Edit and test the template
 ![(Image: preview of the page template)](https://github.com/nnovic/GetFacts/blob/master/docs/preview_page_template.png)
 
+# Section data
+A section is a portion of a web page that contains articles related to a topic. This tutorial will be focused on the "Collections" section of GitHub's Explore page.
+
+### Locate the elements of the Section in the HTML code
+
+Let's get back to the "Explore source code" tab:
+1. Click on the magnifier icon, 
+2. Type "Collections" in the search box and hit "Enter" to locate this text in the web page
+3. Click on the text of the title (hyperlink)
+4. See how the corresponding node is selected in the tree
+5. Inspect the suggested XPath Expression for the selection
+
+
+
 # References
 
 ###### frequently used xpath expressions
